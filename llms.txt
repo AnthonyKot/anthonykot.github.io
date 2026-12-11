@@ -1,0 +1,47 @@
+# Anthony Kot (@AnthonyKot)
+
+> Product Engineer & Independent Maker
+
+Product engineer and independent maker building software, interactive technical monographs, and verifiable web systems. Creator of 32 live deployed applications and casebooks across 91 public repositories.
+
+- Website: https://anthonykot.github.io/
+- GitHub: https://github.com/AnthonyKot
+- LinkedIn: https://www.linkedin.com/in/anton-kot
+- Email: mailto:kotatut@gmail.com
+- Core Stack: TypeScript, Python, Java, Go, JavaScript, Kotlin, SQL, HTML/CSS
+
+## Featured Live Works (12)
+- [Going Concern](https://anthonykot.github.io/going-concern/) ([Source](https://github.com/AnthonyKot/going-concern)): Twenty-eight chapters on running a small business you own, arranged as the sequence of decisions that can actually kill it: demand, payment, economics, operations, resilience. Every figure checked against a primary source.
+- [The Move After the Advice](https://anthonykot.github.io/the-move-after-the-advice/) ([Source](https://github.com/AnthonyKot/the-move-after-the-advice)): A chess book for the player who has read the advice and still does not know what to play. Built as a portable static site with generated, legality-checked positions and a deterministic verification gate.
+- [No Such Form — Fermat’s Last Theorem](https://anthonykot.github.io/fermat-last-theorem/) ([Source](https://github.com/AnthonyKot/fermat-last-theorem)): Twenty-five essays building the proof of Fermat’s Last Theorem one rung at a time, from infinite descent to the modular-form contradiction at level 2 — backed by a machine-checked proof ledger.
+- [Designing LLM-Intensive CLI Tools](https://anthonykot.github.io/designing-llm-intensive-cli-tools/) ([Source](https://github.com/AnthonyKot/designing-llm-intensive-cli-tools)): Evidence-backed engineering field notes on designing reliable, secure, and maintainable LLM and autonomous agent CLI runtimes.
+- [From Pilot to Handover](https://anthonykot.github.io/book25/) ([Source](https://github.com/AnthonyKot/book25)): Eight chapters, one customer integration, every failure reproducible locally — owning an API pilot from bounded promise and ambiguous rows through write recovery, acceptance, and handover.
+- [Blame — Git Archaeology](https://anthonykot.github.io/book16/) ([Source](https://github.com/AnthonyKot/book16)): Each chapter is one archaeological dig in a real public repository — a commit, a diff, a timestamp, a name — reconstructed from version history and reproducible with git commands.
+- [Ten Ways In — The OWASP Top 10](https://anthonykot.github.io/book17/) ([Source](https://github.com/AnthonyKot/book17)): The OWASP Top 10 (2025) told through ten real break-ins and ten real defenses from the public record, paired with a ledger of what the folk story got wrong.
+- [Finish First](https://anthonykot.github.io/finish-first/) ([Source](https://github.com/AnthonyKot/finish-first)): Twenty standalone finish-first essays drawn from technical books: see the payoff first, trace the prerequisites, and complete one exact reading mission with worked examples and exercises.
+- [The Little Book of Deep Learning — Intuition Edition](https://anthonykot.github.io/little-book-of-deep-learning/) ([Source](https://github.com/AnthonyKot/little-book-of-deep-learning)): Interactive HTML/JS study adaptation of François Fleuret’s The Little Book of Deep Learning (v1.3), expanded with geometric intuition, interactive demos, and zero-CDN native MathML.
+- [Stockgame](https://anthonykot.github.io/stockgame/) ([Source](https://github.com/AnthonyKot/stockgame)): Historical investing campaign: read only what was public at a dated cutoff, manage a shared portfolio of overlapping buy/skip/short calls across ten chronological stories, and see what happened.
+- [Hard Half](https://anthonykot.github.io/hardhalf/) ([Source](https://github.com/AnthonyKot/hardhalf)): Beat the model on the hard half of LeetCode weekly contests — Q3 and Q4 problems with a stopwatch and the verified record of which AI models actually solved each one.
+- [Still Working](https://anthonykot.github.io/still-working/) ([Source](https://github.com/AnthonyKot/still-working)): Seven short histories — each starts with something ordinary and follows it back to where it was made. Built to read in ten minutes, or listen.
+
+## Additional Live Works (20)
+- [The Program Is Now a Model](https://anthonykot.github.io/model-not-code/) ([Source](https://github.com/AnthonyKot/model-not-code)): Eight project chapters for a senior software developer moving into ML and AI engineering.
+- [Security Rebook — Which Check Did This Request Skip?](https://anthonykot.github.io/book23/) ([Source](https://github.com/AnthonyKot/book23)): Eleven chapters, one small Go service, ten real API break-ins rebuilt locally, fixed, and re-tested.
+- [Security Is an Engineering Job](https://anthonykot.github.io/book21/) ([Source](https://github.com/AnthonyKot/book21)): Application and product security handbook for experienced software developers in the age of AI.
+- [The Go Shift](https://anthonykot.github.io/book13/) ([Source](https://github.com/AnthonyKot/book13)): Twenty focused engineering labs for experienced developers learning the decisions behind idiomatic Go.
+- [AlgoPath — Interview Prep Dashboard](https://anthonykot.github.io/algopath2/) ([Source](https://github.com/AnthonyKot/algopath2)): Analyze interview problems by company and topic trends and build level-calibrated study plans.
+- [Quantum Information, Explained](https://anthonykot.github.io/quantum-bridge/) ([Source](https://github.com/AnthonyKot/quantum-bridge)): Fifteen chapters on quantum information, each built around one question, calculation, figure, and two worked problems.
+- [Quantum Mechanics, Explained](https://anthonykot.github.io/quantum-quartet/) ([Source](https://github.com/AnthonyKot/quantum-quartet)): Interactive visual companion exploring core principles and calculations in quantum mechanics.
+- [Before It Works](https://anthonykot.github.io/before-it-works/) ([Source](https://github.com/AnthonyKot/before-it-works)): Everyday objects exploded into the hidden material and mechanical inventories required before they work.
+- [NOT FLAT-PACK — Bicycle No. 1](https://anthonykot.github.io/not-flat-pack/) ([Source](https://github.com/AnthonyKot/not-flat-pack)): Illustrated, interactive IKEA-style bicycle assembly manual and exploded technical canvas.
+- [Cabin Anatomy — A Small House in Nine Systems](https://anthonykot.github.io/cabin-anatomy/) ([Source](https://github.com/AnthonyKot/cabin-anatomy)): Visual inventory of the nine systems that turn a patch of forest into a small cabin, compared against a DIY kit.
+- [Plans Upstairs, Danger Downstairs](https://anthonykot.github.io/book14/) ([Source](https://github.com/AnthonyKot/book14)): Decision-forcing historical casebook reconstructing eight famous disasters as they looked before the outcome was known.
+- [Sixty Years Later — Lem’s Summa Technologiae](https://anthonykot.github.io/book15/) ([Source](https://github.com/AnthonyKot/book15)): Ten essays revisiting Stanisław Lem’s forecasts in Summa Technologiae, graded against 2026 reality.
+- [The Window](https://anthonykot.github.io/book10/) ([Source](https://github.com/AnthonyKot/book10)): One year, twenty school systems, one question: which world literature outsiders each curriculum admits.
+- [The Entrance Exam](https://anthonykot.github.io/book12/) ([Source](https://github.com/AnthonyKot/book12)): Comparative look at how fifteen countries introduce themselves through their civic integration exams.
+- [The Second Engine](https://anthonykot.github.io/book18/) ([Source](https://github.com/AnthonyKot/book18)): Seven evidence-led essays testing modern technical businesses before committing engineering time.
+- [The Third Engine](https://anthonykot.github.io/book19/) ([Source](https://github.com/AnthonyKot/book19)): Research-in-public screening of non-software businesses against demand, economics, language, and AI gates.
+- [DutchABC](https://anthonykot.github.io/dutch-abc/) ([Source](https://github.com/AnthonyKot/dutch-abc)): Fourteen chapters on reading real Dutch letters, forms, and contracts for long-term residents in the Netherlands.
+- [Your Aim Is Fine](https://anthonykot.github.io/your-aim-is-fine/) ([Source](https://github.com/AnthonyKot/your-aim-is-fine)): Sixteen Counter-Strike 2 tactical decisions anchored on real rounds from IEM Cologne Major 2026, cited to the second.
+- [Winning Is a Separate Skill](https://anthonykot.github.io/separate-skill/) ([Source](https://github.com/AnthonyKot/separate-skill)): Thirty-two chapters on Dota 2 decision-making, with every figure traceable to match IDs, patch notes, or bracket samples.
+- [Between the Posts](https://anthonykot.github.io/book24/) ([Source](https://github.com/AnthonyKot/book24)): A structured personal handbook on goalkeeping positioning, angles, and split-second decisions.
